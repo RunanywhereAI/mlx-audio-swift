@@ -66,7 +66,7 @@ let package = Package(
 
     ],
     dependencies: [
-        .package(url: "https://github.com/RunanywhereAI/mlx-swift.git", exact: "0.33.100"),
+        .package(url: "https://github.com/RunanywhereAI/mlx-swift.git", exact: "0.33.101"),
         .package(url: "https://github.com/huggingface/swift-transformers.git", .upToNextMajor(from: "1.4.0")),
         .package(url: "https://github.com/huggingface/swift-huggingface.git", .upToNextMajor(from: "1.0.1")),
         .package(url: "https://github.com/facebook/zstd.git", from: "1.5.7")
